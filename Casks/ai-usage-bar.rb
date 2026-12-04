@@ -1,6 +1,6 @@
 cask "ai-usage-bar" do
-  version "1.4.0"
-  sha256 "fa3107bff3e7f615b1d187a5fbfad7927768a9dd13ae5cfa3666e30a2c37cf19"
+  version "1.4.2"
+  sha256 "0b49689f7b6f5eb6f9c1b93a604e158175a8c8d227cc9b42b1308767168d826d"
 
   url "https://github.com/hong-minji/ai-usage-bar/releases/download/v#{version}/AIUsageBar-#{version}-universal.zip"
   name "AI Usage Bar"
